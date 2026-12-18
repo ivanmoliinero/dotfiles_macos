@@ -45,4 +45,7 @@ Connectivity between mobile proxy to allow Wake-On-LAN directly from within LAN 
 ## RustDesk
 Usage of desktop directly from Laptop. Used with direct IP obtained from Tailscale network.
 
+## DaisyDisk
+Tool to analyze disk usage and what directories are consuming tons of GBs.
+
 Planning on switching to NixOS (OS based entirely on this) on my desktop in the near future.
